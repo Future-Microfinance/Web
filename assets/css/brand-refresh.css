@@ -113,3 +113,10 @@ summary .caret { color:var(--gold); }
 .branches-note { margin-top:1.35rem; }
 @media (max-width:900px) { .branches-list { grid-template-columns:1fr; } .branch-card-wide { grid-template-columns: minmax(145px,34%) minmax(0,1fr) 28px; } }
 @media (max-width:520px) { .branches-list { gap:.8rem; } .branch-card-wide { grid-template-columns:112px minmax(0,1fr) 24px; gap:.75rem; min-height:112px; padding:.55rem; } .branch-image { height:100px; } .branch-info h3 { font-size:.98rem; } .branch-info p { font-size:.82rem; } .branch-kicker { font-size:.66rem; } .branch-arrow { width:24px; height:24px; } }
+
+
+/* Soft-focus photographic branch cards */
+.branch-image { position:relative; isolation:isolate; }
+.branch-image img { filter:blur(2.7px) saturate(.82); transform:scale(1.055); }
+.branch-card-wide:hover .branch-image img { transform:scale(1.09); filter:blur(2.3px) saturate(.88); }
+.branch-image::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(5,67,49,.35),rgba(5,67,49,.04)); pointer-events:none; }
