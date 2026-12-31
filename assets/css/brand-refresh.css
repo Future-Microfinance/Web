@@ -120,3 +120,7 @@ summary .caret { color:var(--gold); }
 .branch-image img { filter:blur(2.7px) saturate(.82); transform:scale(1.055); }
 .branch-card-wide:hover .branch-image img { transform:scale(1.09); filter:blur(2.3px) saturate(.88); }
 .branch-image::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(5,67,49,.35),rgba(5,67,49,.04)); pointer-events:none; }
+
+.branches-list .branch-card-wide{grid-template-columns:minmax(110px,32%) minmax(0,1fr)}
+.branch-links{display:flex;flex-wrap:wrap;gap:.2rem .9rem;margin-top:.4rem!important}
+.branch-links a{display:inline-block;padding:.3rem 0;font-weight:700;color:var(--accent-dark)}
