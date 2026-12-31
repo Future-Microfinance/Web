@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a welcoming neighborhood street">
+<rect width="640" height="360" fill="#e9eee8"/>
+<circle cx="520" cy="68" r="34" fill="#d5a64d" opacity=".85"/>
+<path d="M0 238 Q150 205 300 235 T640 225 V360 H0Z" fill="#d5dfd5"/>
+<path d="M0 286 H640 V360 H0Z" fill="#c2d0c5"/>
+<path d="M35 118 H250 V276 H35Z" fill="#f7f5ec"/>
+<path d="M35 118 L142 68 L250 118Z" fill="#0b5b45"/>
+<rect x="58" y="145" width="58" height="62" rx="4" fill="#a8c8bd"/>
+<rect x="130" y="145" width="92" height="131" rx="3" fill="#fffdf5"/>
+<rect x="145" y="160" width="62" height="116" fill="#0b5b45"/>
+<rect x="145" y="160" width="62" height="16" fill="#d5a64d"/>
+<path d="M276 145 H590 V276 H276Z" fill="#f4f0e4"/>
+<path d="M276 145 L430 92 L590 145Z" fill="#0b5b45"/>
+<rect x="304" y="168" width="70" height="58" rx="4" fill="#a8c8bd"/>
+<rect x="394" y="168" width="70" height="58" rx="4" fill="#a8c8bd"/>
+<rect x="488" y="166" width="74" height="110" rx="3" fill="#fffdf5"/>
+<rect x="499" y="179" width="52" height="97" fill="#0b5b45"/>
+<rect x="499" y="179" width="52" height="15" fill="#d5a64d"/>
+<path d="M0 310 Q160 280 320 312 T640 300" fill="none" stroke="#fff" stroke-width="5" opacity=".65"/>
+<path d="M18 260 Q10 210 42 188 Q75 211 62 260Z" fill="#b9cdbd"/>
+<path d="M12 267 H68" stroke="#775b3b" stroke-width="9" stroke-linecap="round"/>
+<path d="M590 272 Q580 216 612 194 Q644 216 632 272Z" fill="#b9cdbd"/>
+<path d="M584 278 H638" stroke="#775b3b" stroke-width="9" stroke-linecap="round"/>
+<g fill="#d5a64d" opacity=".9"><circle cx="88" cy="95" r="4"/><circle cx="270" cy="70" r="3"/><circle cx="350" cy="55" r="4"/></g>
+</svg>
